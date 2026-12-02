@@ -13,7 +13,7 @@ body{margin:0;background:#16181B}
 a{color:inherit;text-decoration:none}a:hover{opacity:.85}
 input,select,textarea{font:inherit}
 </style>
-<style>html{scroll-behavior:smooth} @media (max-width:640px){h1{font-size:42px !important}}</style>
+<style>html{scroll-behavior:smooth} @media (max-width:640px){h1{font-size:42px !important}} @media (max-width:700px){.span-2{grid-column:auto !important}}</style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1A1C1F; background: #F3F4F2; min-width: 0">
@@ -106,6 +106,12 @@ input,select,textarea{font:inherit}
 </article>
 
 <article style="background: #FFFFFF; border: 1px solid #E1E3E0; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="width: 48px; height: 48px; border-radius: 10px; background: #16181B; color: #F2B705; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 A6 6 0 0 0 8.5 13.9 V16 H15.5 V13.9 A6 6 0 0 0 12 3 Z"></path><path d="M9.5 19 H14.5 M10.5 21.5 H13.5"></path></svg></div>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: 21px">Exterior Lighting</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #565B62">Landscape, security and parking lot lighting: path lights, floodlights, motion sensors and LED pole light upgrades.</p>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E1E3E0; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
 <div style="width: 48px; height: 48px; border-radius: 10px; background: #16181B; color: #F2B705; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 15 L8 9 H21 L16 15 Z"></path><path d="M3 15 V18 H16 V15 M16 18 L21 12 V9"></path></svg></div>
 <h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: 21px">Concrete</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #565B62">Driveways, patios, sidewalks, steps and commercial flatwork.</p>
@@ -144,7 +150,7 @@ input,select,textarea{font:inherit}
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #565B62">Debris, old materials and junk removed with our own trucks and trailer.</p>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E1E3E0; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 12px; grid-column: 1 / -1">
+<article class="span-2" style="background: #FFFFFF; border: 1px solid #E1E3E0; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 12px; grid-column: span 2">
 <div style="width: 48px; height: 48px; border-radius: 10px; background: #16181B; color: #F2B705; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3 V21 M4 7.5 L20 16.5 M4 16.5 L20 7.5"></path></svg></div>
 <h3 style="margin: 0; font-family: Archivo, sans-serif; font-weight: 700; font-size: 21px">Maintenance Plans</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #565B62">Yearly checkups for roofs, gutters, pavement and gravel drives, with snow and ice service for businesses.</p>
@@ -308,6 +314,7 @@ input,select,textarea{font:inherit}
 <label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Roofing</label>
 <label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Siding</label>
 <label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Gutters</label>
+<label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Exterior lighting</label>
 <label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Concrete</label>
 <label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Fencing</label>
 <label style="display: flex; align-items: center; gap: 8px"><input type="checkbox" style="width: 18px; height: 18px">Asphalt maintenance / sealcoating</label>
